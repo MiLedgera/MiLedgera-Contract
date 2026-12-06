@@ -1,0 +1,13 @@
+/target
+**/test_snapshots/
+.soroban/
+.stellar/
+.env*
+!.env.example
+
+# agent scratch files — keep implementation notes local only
+IMPLEMENTATION.md
+NOTES.md
+*.plan.md
+.claude/
+notes/
